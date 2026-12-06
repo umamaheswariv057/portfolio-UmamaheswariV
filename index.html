@@ -65,7 +65,7 @@ body,button,input,textarea{font-family:"DM Sans",system-ui,-apple-system,"Segoe 
 .in2{position:absolute;inset:17%}.spin{position:absolute;inset:0;animation:orb 20s linear infinite}.spin.rev{animation-direction:reverse}
 .sat{position:absolute;top:0;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(28,20,14,.92);border:1px solid rgba(79,157,222,.5);display:grid;place-items:center;font-size:1.5rem;color:var(--b);box-shadow:0 0 18px rgba(79,157,222,.35);animation:orb 20s linear infinite}
 @keyframes orb{to{transform:rotate(360deg)}}.core{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
-.tl{position:relative;padding-left:36px;margin-top:20px}.tli{position:relative;margin-bottom:30px}
+.etl{position:relative;padding-left:36px;margin-top:20px;display:block}.tli{position:relative;margin-bottom:30px}
 .tline{position:absolute;left:11px;top:22px;bottom:60px;width:2px;transform-origin:top;background:linear-gradient(var(--a),var(--b))}
 .dotp{position:absolute;left:-32px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--a);box-shadow:0 0 0 4px rgba(79,157,222,.25),0 0 16px var(--a)}
 .chip{display:inline-block;font-size:.78rem;padding:5px 12px;margin:0 6px 6px 0;border-radius:999px;border:1px solid var(--bd);background:rgba(79,157,222,.12);color:#9fd0ff}
@@ -249,7 +249,7 @@ function Certs(){const[z,sz]=useState(null);return html`<div class="in">
 function Edu(){return html`<div class="in">
   <${motion.h2} class="g" ...${up(0)}>Education<//>
   <${motion.p} ...${up(1)}>Where I’m learning and where I started.<//>
-  <div class="tl"><${motion.div} class="tline" initial=${{scaleY:0}} animate=${{scaleY:1}} transition=${{duration:1.6,ease:'easeInOut'}}/>
+  <div class="etl"><${motion.div} class="tline" initial=${{scaleY:0}} animate=${{scaleY:1}} transition=${{duration:1.6,ease:'easeInOut'}}/>
     ${EDU.map((e,i)=>html`<${motion.div} key=${e.t} class="tli" initial=${{opacity:0,x:-40}} animate=${{opacity:1,x:0}} transition=${{duration:.8,delay:.4+i*.5}}>
       <${motion.span} class="dotp" animate=${{scale:[1,1.35,1]}} transition=${{repeat:Infinity,duration:2.2,delay:i*.6}}/>
       <div class="card">
